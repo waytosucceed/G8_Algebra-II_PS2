@@ -1,0 +1,125 @@
+{
+  "heading": "G8_Substitute Values",
+  "topics": [
+    {
+      "heading": "Substitute Values",
+      "questions": [
+        {
+          "questionNo": 1,
+          "question": [
+            "Find the value of the expression when b = 3.<br>Expression: 6b<br>6b = 6 × ______<br>= ______"
+          ],
+          "input": ["", ""],
+          "answer": ["3", "18"]
+        },
+        {
+          "questionNo": 2,
+          "question": [
+            "Evaluate the expression when x = –4.<br>Expression: 7x<br>7x = ______ × ______<br>= ______"
+          ],
+          "input": ["", "", ""],
+          "answer": ["7", "-4", "-28"]
+        },
+        {
+          "questionNo": 3,
+          "question": [
+            "Substitute m = 3 and n = 2, and find the value of the expression.<br>Expression: 5m + 4n<br>5m + 4n<br>= 5 × ______ + 4 × ______<br>= ______ + ______<br>= ______"
+          ],
+          "input": ["", "", "", "", ""],
+          "answer": ["3", "2", "15", "8", "23"]
+        },
+        {
+          "questionNo": 4,
+          "question": [
+            "Find the value of the following expression when p = –2 and q = 5.<br>Expression: 4p + q<br>4p + q<br>= 4 × ______ + ______<br>= ______ + ______<br>= ______"
+          ],
+          "input": ["", "", "", "", ""],
+          "answer": ["-2", "5", "-8", "5", "-3"]
+        },
+        {
+          "questionNo": 5,
+          "question": [
+            "Calculate the value of the expression for n = 6.<br>Expression: n²<br>n²<br>= ______²<br>= ______"
+          ],
+          "input": ["", ""],
+          "answer": ["6", "36"]
+        },
+        {
+          "questionNo": 6,
+          "question": [
+            "Evaluate the expression when a = 4 and b = 2.<br>Expression: a² + b<br>a² + b<br>= ______² + ______<br>= ______ + ______<br>= ______"
+          ],
+          "input": ["", "", "", "", ""],
+          "answer": ["4", "2", "16", "2", "18"]
+        },
+        {
+          "questionNo": 7,
+          "question": [
+            "Substitute x = 3 and y = –2 into the expression and simplify.<br>Expression: 2x² − 4y<br>2x² − 4y<br>= 2 × ______² − 4 × ______<br>= 2 × ______ + ______<br>= ______ + ______<br>= ______"
+          ],
+          "input": ["", "", "", "", "", "", ""],
+          "answer": ["3", "-2", "9", "8", "18", "8", "26"]
+        },
+        {
+          "questionNo": 8,
+          "question": [
+            "If p = –2 and q = 4, find the value of:<br>Expression: 3p² + 2q<br>3p² + 2q<br>= 3 × (______)² + 2 × ______<br>= 3 × ______ + ______<br>= ______ + ______<br>= ______"
+          ],
+          "input": ["", "", "", "", "", "", ""],
+          "answer": ["-2", "4", "4", "8", "12", "8", "20"]
+        },
+        {
+          "questionNo": 9,
+          "question": [
+            "Find the value of the expression when a = 1, b = 2 and c = 4.<br>Expression: 3a + 2b + c²<br>3a + 2b + c²<br>= 3 × ______ + 2 × ______ + ______²<br>= ______ + ______ + ______<br>= ______"
+          ],
+          "input": ["", "", "", "", "", "", ""],
+          "answer": ["1", "2", "4", "3", "4", "16", "23"]
+        },
+        {
+          "questionNo": 10,
+          "question": [
+            "Evaluate the expression for m = 3, n = 2 and p = 1.<br>Expression: m²n + 3np<br>m²n + 3np<br>= ______² × ______ + 3 × ______ × ______<br>= ______ × ______ + 3 × ______<br>= ______ + ______<br>= ______"
+          ],
+          "input": ["", "", "", "", "", "", "", "", "",""],
+          "answer": ["3", "2", "2", "1", "9", "2", "2", "18", "6", "24"]
+        },
+        {
+          "questionNo": 11,
+          "question": [
+            "Two students evaluated the expression below using the given values.<br>Expression: 4m − 5n<br>Given: m = −3, n = 2<br>Arnav says:<br>The value of the expression is −22.<br>Diya says:<br>The value of the expression is 2.<br>Who is correct?"
+          ],
+          "options": ["Only Arnav", "Only Diya", "Neither Arnav nor Diya"],
+          "answer": 0
+        },
+        {
+          "questionNo": 12,
+          "question": [
+            "Two students evaluated the expression below using the given values.<br>Expression: p² + 3qr<br>Given: p = −2, q = −1, r = 4<br>Vivaan says:<br>The value of the expression is −8.<br>Anaya says:<br>The value of the expression is −16.<br>Who is correct?"
+          ],
+          "options": ["Only Vivaan", "Only Anaya", "Neither Vivaan nor Anaya"],
+          "answer": 0
+        },
+        {
+          "questionNo": 13,
+          "question": [
+            "Complete the following table by substituting the value of the given variable in the expression."
+          ],
+          "tableStructure": [
+            [
+              "y",
+              "3",
+              { "fraction": { "numerator": "1", "denominator": "4" } },
+              "−2",
+              "2.5"
+            ],
+            ["4y + 3", "15", "INPUT", "INPUT", "INPUT"],
+            ["7 − y", "INPUT", { "fraction": { "numerator": "27", "denominator": "4" } }, "9", "INPUT"],
+            ["2y − 5", "1", "FRACTION_INPUT", "INPUT", "INPUT"]
+          ],
+          "answer": ["4", "-5", "13","4",  "4.5", "-9", "2", "-9","0"]
+        }
+      ]
+    }
+  ]
+}
